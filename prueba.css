@@ -1,0 +1,1045 @@
+/* =========================================================
+    DELIZIA.CSS - Estilos Unificados, Dinámicos y Avanzados
+    ========================================================= */
+
+/* Variables de Color */
+:root {
+    --primary: #0077b6; /* Azul Oscuro Delizia */
+    --primary-light: #00b4d8; /* Azul Brillante */
+    --secondary: #023e8a; /* Azul Marino (Texto) */
+    --accent: #ffc107; /* Amarillo (Acento) */
+    --bg-light: #f5f8fb; /* Fondo muy claro */
+    --bg-light-blue: #e0f7ff; /* Fondo para secciones claras */
+    --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Base y Transiciones globales para la suavidad del diseño */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-light);
+    color: var(--secondary);
+}
+
+* {
+    transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94); /* Curva de transición mejorada */
+}
+
+/* Utilitarios */
+.bg-light-blue { background-color: var(--bg-light-blue) !important; }
+
+/* 1. Header/Navbar & BORDER ANIMADO */
+.topbar {
+    background-color: white !important;
+    border-bottom: 5px solid var(--primary);
+}
+
+.logo-img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    /* Estilo Base Circular */
+    border: 3px solid var(--primary-light);
+}
+
+/* Borde Animado (Logo en el Header) */
+.border-animated {
+    border-radius: 50%;
+    animation: pulseBorder 2s infinite alternate;
+}
+
+@keyframes pulseBorder {
+    from { box-shadow: 0 0 0 0 rgba(0, 180, 216, 0.7); }
+    to { box-shadow: 0 0 0 8px rgba(0, 180, 216, 0); }
+}
+
+/* 2. Hero Section */
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://via.placeholder.com/1920x600/0077b6/ffffff?text=Fábrica+Láctea+Delizia') center/cover no-repeat;
+    height: 500px;
+}
+
+/* Hover 3D (Botones principales) */
+.hover-3d:hover {
+    transform: perspective(1000px) rotateX(7deg) translateY(-5px) !important;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3) !important;
+}
+
+/* 3. IMÁGENES DINÁMICAS */
+/* Hover de Escala (Carrusel) */
+.image-scale-hover {
+    transition: transform 0.5s ease;
+}
+.image-scale-hover:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+}
+
+/* Hover de Movimiento (Imágenes de Misión/Catálogo) */
+.image-move-hover {
+    transition: transform 0.6s ease-out;
+}
+.image-move-hover:hover {
+    transform: translate(5px, -5px);
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Formas de Imagen */
+.avatar-circular {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--accent);
+}
+
+/* 4. Títulos de Sección */
+.section-title {
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+    display: table; /* Para centrar el borde inferior */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* 5. Tarjetas (Cards) */
+.card-destacada, .blog-card, .producto-card {
+    overflow: hidden;
+}
+
+/* Hover de Crecimiento (Blog/Tarjetas pequeñas) */
+.hover-grow:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 15px 30px rgba(0, 119, 182, 0.3) !important;
+}
+
+/* Hover de Pulsación (Botones secundarios y servicios) */
+.hover-pulse {
+    animation: none !important;
+}
+.hover-pulse:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 10px rgba(0, 119, 182, 0.1);
+}
+
+/* Hover de Resplandor (Flip Cards) */
+.hover-glow:hover .flip-front {
+    box-shadow: 0 0 20px rgba(255, 193, 7, 0.8);
+}
+
+/* 6. TESTIMONIOS (Sección Nueva) */
+.testimonial-card {
+    border-top: 5px solid var(--primary-light);
+    border-radius: 15px;
+    text-align: center;
+}
+
+/* Hover de Sacudida (Testimonios) */
+.hover-shake:hover {
+    animation: shake 0.3s ease-in-out infinite alternate;
+}
+
+@keyframes shake {
+    from { transform: translateX(-2px); }
+    to { transform: translateX(2px); }
+}
+
+/* 7. Footer Mejorado */
+.footer-delizia {
+    background-color: var(--secondary) !important;
+    border-top: 8px solid var(--primary-light);
+}
+
+.footer-logo {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border: 3px solid white;
+}
+
+.footer-link {
+    color: var(--bg-light-blue);
+    text-decoration: none;
+    padding: 3px 0;
+    display: inline-block;
+    position: relative;
+    font-size: 0.95rem;
+}
+
+.footer-link:hover {
+    color: var(--accent);
+    transform: translateX(5px);
+}
+
+.social-icons-group .social-icon-link {
+    color: var(--primary-light);
+    transition: color 0.3s, transform 0.3s;
+}
+
+.social-icons-group .social-icon-link:hover {
+    color: var(--accent);
+    transform: scale(1.2) rotate(10deg);
+}
+
+/* Estilos existentes (mantener para funcionalidad) */
+.carousel-img { height: 450px; object-fit: cover; }
+.card-destacada .card-img-top { height: 200px; object-fit: cover; }
+.producto-card .card-img-top { height: 150px; object-fit: cover; }
+.service-box { background-color: white; border: 1px solid var(--primary-light); border-bottom: 5px solid var(--primary); }
+.service-box:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15) !important; }/*
+ * ---------------------------------------------------------
+ * ARCHIVO CSS: delizia.css
+ * Tema: Delizia Bolivia - Catálogo Máximo
+ * Descripción: Contiene todos los estilos para la página, incluyendo
+ * variables, animaciones y mejoras en carrusel y productos.
+ * ---------------------------------------------------------
+ */
+
+/* ---------------------------------------------------------
+    1. VARIABLES Y RESET BÁSICO
+   --------------------------------------------------------- */
+:root {
+    /* Colores Primarios de Delizia */
+    --primary: #0077b6;      /* Azul fuerte (Branding) */
+    --primary-light: #00b4d8; /* Azul claro (Acentos) */
+    --secondary: #212529;    /* Negro/Gris oscuro (Texto y Fondo) */
+    --accent: #ffb703;       /* Amarillo (Promociones, Botones) */
+    --danger: #ef233c;       /* Rojo (Ofertas, Alertas) */
+    --text-dark: #333;
+    --text-light: #f8f9fa;
+    --bg-light-blue: #e0f7fa; /* Fondo suave para secciones */
+}
+
+/* Reset de fuentes y Box-sizing */
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-dark);
+    line-height: 1.6;
+    background-color: #f8f9fa;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    color: var(--secondary);
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary);
+    transition: color 0.3s, opacity 0.3s;
+}
+
+a:hover {
+    color: var(--primary-light);
+}
+
+.bg-primary { background-color: var(--primary) !important; }
+.bg-primary-light { background-color: var(--primary-light) !important; }
+.text-primary { color: var(--primary) !important; }
+.text-primary-light { color: var(--primary-light) !important; }
+.bg-secondary { background-color: var(--secondary) !important; }
+.bg-accent { background-color: var(--accent) !important; }
+.text-accent { color: var(--accent) !important; }
+
+/* Botones personalizados */
+.btn-primary {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    font-weight: 600;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-light);
+    border-color: var(--primary-light);
+    transform: translateY(-2px);
+}
+
+.btn-warning {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: var(--secondary);
+    font-weight: 700;
+}
+
+.btn-warning:hover {
+    background-color: #e5a400; /* Tono de amarillo más oscuro */
+    border-color: #e5a400;
+    color: var(--secondary);
+}
+
+/* Título de Sección con Decoración */
+.section-title {
+    font-size: 2.2rem;
+    font-weight: 900;
+    position: relative;
+    padding-bottom: 10px;
+    color: var(--secondary);
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background-color: var(--accent);
+    border-radius: 2px;
+}
+
+/* ---------------------------------------------------------
+    2. HEADER Y NAVBAR
+   --------------------------------------------------------- */
+.topbar {
+    background-color: var(--text-light);
+    border-bottom: 3px solid var(--primary-light);
+    position: sticky;
+    top: 0;
+    z-index: 1020;
+}
+
+.logo-img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border: 3px solid var(--primary);
+    transition: transform 0.5s;
+}
+
+.logo-img:hover {
+    transform: rotate(360deg);
+}
+
+.brand-title {
+    color: var(--primary);
+    font-weight: 900;
+    font-size: 1.5rem;
+}
+
+.brand-sub {
+    font-size: 0.8rem;
+    color: var(--accent);
+    font-weight: 600;
+}
+
+.nav-link {
+    font-weight: 600;
+    color: var(--secondary) !important;
+    padding: 0.5rem 1rem;
+    position: relative;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: var(--primary) !important;
+}
+
+.nav-link.active::after {
+    content: '';
+    display: block;
+    width: 60%;
+    height: 3px;
+    background: var(--accent);
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 2px;
+}
+
+/* ---------------------------------------------------------
+    3. CARRUSEL Y CABECERA (MEJORAS ESPECÍFICAS)
+   --------------------------------------------------------- */
+
+/* Aumentar la altura del carrusel para más impacto visual */
+.header-carousel .carousel-item {
+    height: 450px; 
+}
+
+/* Clases de Opacidad para el Caption del Carrusel (Mayor Legibilidad) */
+.bg-primary-dark-opac { background: rgba(0, 119, 182, 0.7); } /* Azul oscuro semi-transparente */
+.bg-danger-dark-opac { background: rgba(220, 53, 69, 0.7); } /* Rojo semi-transparente */
+.bg-warning-dark-opac { background: rgba(255, 193, 7, 0.8); } /* Amarillo más denso */
+
+/* Hacer que el fondo del caption ocupe el 100% del ancho del slide y tenga más padding */
+.carousel-caption {
+    width: 100%;
+    max-width: none;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    transform: none; /* Desactivamos el transform para centrar completamente */
+    padding: 60px 20px;
+    border-radius: 0; /* Quitamos el borde para un look más moderno en el banner */
+}
+
+/* Mejorar la legibilidad del texto en el caption */
+.carousel-caption h1 {
+    font-size: 3.5rem;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8); /* Sombra más fuerte */
+    margin-bottom: 0.5rem;
+}
+
+.carousel-caption p {
+    font-size: 1.3rem;
+    font-weight: 500;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+
+/* ---------------------------------------------------------
+    4. CATÁLOGO DE PRODUCTOS
+   --------------------------------------------------------- */
+.producto-card {
+    overflow: hidden;
+    border: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.4s, box-shadow 0.4s;
+    background-color: white;
+}
+
+.producto-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.producto-card img {
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+/* Animación de la imagen al hacer hover en la tarjeta */
+.producto-card:hover .image-move-hover {
+    transform: scale(1.05) rotate(1deg);
+}
+
+.producto-card .card-body {
+    padding: 15px;
+}
+
+.producto-card .card-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.producto-card .price {
+    font-size: 1.4rem;
+    font-weight: 900;
+    color: var(--accent);
+    margin-bottom: 10px;
+}
+
+.pill-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    z-index: 5;
+    color: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+/* ---------------------------------------------------------
+    5. PROMOCIONES DESTACADAS (FLIP CARDS Y TARJETAS 3D)
+   --------------------------------------------------------- */
+.bg-light-blue {
+    background-color: var(--bg-light-blue) !important;
+}
+
+/* Estilo para Tarjetas Destacadas */
+.card-destacada {
+    border-radius: 15px;
+    border: 1px solid #ddd;
+}
+
+.card-destacada img {
+    height: 150px;
+    object-fit: cover;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.badge-custom {
+    position: absolute;
+    top: -10px;
+    right: 15px;
+    padding: 8px 15px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 800;
+    color: white;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+    z-index: 10;
+    transform: rotate(5deg);
+}
+
+/* Estilos Flip Card */
+.flip-card {
+    background-color: transparent;
+    width: 100%;
+    height: 250px;
+    perspective: 1000px; /* Distancia del observador para 3D */
+    border-radius: 10px;
+}
+
+.flip-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+    border-radius: 10px;
+}
+
+.flip-card:hover .flip-inner {
+    transform: rotateY(180deg);
+}
+
+.flip-front, .flip-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    -webkit-backface-visibility: hidden; /* Oculta la parte trasera */
+    backface-visibility: hidden;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.flip-front {
+    background-color: white;
+    color: var(--secondary);
+}
+
+.flip-front img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.flip-back {
+    background-color: var(--primary);
+    color: white;
+    transform: rotateY(180deg);
+}
+
+.flip-back h5 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    color: inherit; /* Hereda el color del flip-back */
+}
+
+.flip-back .flip-text {
+    font-size: 0.9rem;
+    font-weight: 300;
+    margin-bottom: 15px;
+    color: inherit;
+}
+
+/* ---------------------------------------------------------
+    6. RECETAS/BLOG (TARJETAS DE CONTENIDO)
+   --------------------------------------------------------- */
+.blog-card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: all 0.3s;
+}
+
+.blog-card:hover {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15) !important;
+}
+
+.blog-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.blog-card .card-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-top: 5px;
+}
+
+.read-more-link {
+    font-weight: 600;
+    color: var(--danger);
+    transition: color 0.3s;
+}
+
+.read-more-link:hover {
+    color: var(--accent);
+}
+
+/* Estilos para el Modal de Recetas */
+.modal-header.bg-primary {
+    background-color: var(--primary) !important;
+}
+.modal-body ol li {
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+/* ---------------------------------------------------------
+    7. FOOTER
+   --------------------------------------------------------- */
+.footer-delizia {
+    background-color: var(--secondary);
+}
+
+.footer-logo {
+    width: 60px;
+    height: 60px;
+    border: 3px solid var(--accent);
+    object-fit: cover;
+}
+
+.footer-link {
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 2;
+    transition: color 0.3s;
+}
+
+.footer-link:hover {
+    color: var(--primary-light);
+}
+
+.social-icons-group a {
+    color: var(--accent);
+    transition: color 0.3s;
+}
+
+.social-icons-group a:hover {
+    color: var(--primary-light);
+}
+
+/* ---------------------------------------------------------
+    8. ANIMACIONES Y EFECTOS VISUALES
+   --------------------------------------------------------- */
+
+/* Hover 3D (Levantar ligeramente y rotar) */
+.hover-3d {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-3d:hover {
+    transform: translate3d(0, -5px, 0) scale(1.01);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Hover Pulse (Botón que late) */
+.hover-pulse {
+    animation-duration: 0.3s;
+    animation-timing-function: ease-in-out;
+}
+
+.hover-pulse:hover {
+    animation-name: pulse;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+/* Hover Grow (Crecer suavemente) */
+.hover-grow {
+    transition: transform 0.3s ease;
+}
+
+.hover-grow:hover {
+    transform: scale(1.03);
+}
+
+/* Hover Glow (Brillo en las promociones) */
+.hover-glow {
+    transition: box-shadow 0.3s ease;
+}
+
+.hover-glow:hover {
+    box-shadow: 0 0 15px var(--accent), 0 0 30px rgba(255, 183, 3, 0.5) !important;
+}
+
+/* Animaciones de Entrada (usadas en el carrusel) */
+.animate-fade-in {
+    opacity: 0;
+    animation: fadeIn 1s forwards;
+}
+
+.animate-fade-in.delay-2 {
+    animation-delay: 0.5s;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------------------------------------------------------
+    9. VAQUITA FLOTANTE (Fixed)
+   --------------------------------------------------------- */
+.vaquita {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+    transition: transform 0.5s;
+    cursor: pointer;
+}
+
+.vaquita-dancing {
+    /* Animación de leve rebote para la vaquita */
+    animation: vaquita-dance 3s infinite ease-in-out;
+}
+
+@keyframes vaquita-dance {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-5px) scale(1.03); }
+    100% { transform: translateY(0); }
+}
+
+/* Estilo para el mensaje que aparece junto a la vaquita */
+.vaquita-message {
+    position: fixed;
+    bottom: 120px;
+    right: 20px;
+    background: var(--accent);
+    color: var(--secondary);
+    padding: 8px 15px;
+    border-radius: 10px 10px 0 10px;
+    font-weight: 600;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    opacity: 0;
+    /* La animación de aparición se maneja en el HTML/Inline Style */
+}
+
+/* ---------------------------------------------------------
+    10. MEDIA QUERIES (RESPONSIVE)
+   --------------------------------------------------------- */
+@media (max-width: 992px) {
+    /* Ajustes para tabletas */
+    .brand-title {
+        font-size: 1.3rem;
+    }
+    .header-carousel .carousel-item {
+        height: 350px;
+    }
+    .carousel-caption h1 {
+        font-size: 2.5rem;
+    }
+    .carousel-caption p {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Ajustes para móviles */
+    .topbar .container {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .topbar a {
+        justify-content: center;
+        width: 100%;
+    }
+    .navbar-collapse {
+        margin-top: 10px;
+    }
+    .header-carousel .carousel-item {
+        height: 300px;
+    }
+    .carousel-caption {
+        padding: 40px 15px;
+    }
+    .carousel-caption h1 {
+        font-size: 1.8rem;
+    }
+    .carousel-caption p {
+        font-size: 0.9rem;
+    }
+    .section-title {
+        font-size: 1.8rem;
+    }
+    .vaquita, .vaquita-message {
+        display: none; /* Ocultar en dispositivos muy pequeños */
+    }
+}
+
+/* FIN DEL ARCHIVO CSS */
+/* ---------------------------------------------------------
+    11. ESTILOS DE LA PÁGINA DE CONTACTO
+   --------------------------------------------------------- */
+
+/* Banner de Contacto */
+.contact-banner {
+    height: 300px;
+    background: linear-gradient(rgba(0, 119, 182, 0.85), rgba(0, 119, 182, 0.85)), url('https://picsum.photos/1920/600/?random=4&blur=1');
+    background-size: cover;
+    background-position: center;
+}
+
+.text-white-75 {
+    color: rgba(255, 255, 255, 0.75) !important;
+}
+
+/* Responsive Map Container */
+.map-responsive {
+    overflow: hidden;
+    padding-bottom: 56.25%; /* Relación de aspecto 16:9 */
+    position: relative;
+    height: 0;
+}
+
+.map-responsive iframe {
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+}
+
+/* Tarjeta de Información de Contacto */
+.contact-info-card {
+    border-left: 5px solid var(--accent);
+    background-color: #ffffff;
+    padding: 20px !important;
+}
+
+.contact-info-card p {
+    margin-bottom: 8px !important;
+    font-size: 1rem;
+}
+
+/* Formulario */
+.contact-form {
+    border: 1px solid var(--bg-light-blue);
+    background-color: #fff;
+}
+
+.form-control, .form-select {
+    border-radius: 8px;
+    padding: 10px 15px;
+    transition: border-color 0.3s;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--primary-light);
+    box-shadow: 0 0 0 0.25rem rgba(0, 180, 216, 0.25);
+}
+
+/* Tarjetas de Iconos de Contacto Rápido */
+.contact-icon-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    border-radius: 10px;
+    width: 200px; /* Ancho fijo para consistencia */
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.contact-icon-card:hover {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15) !important;
+    transform: translateY(-5px);
+}
+
+
+/*=====================================
+  Variables de Color (Asegúrate de que coincidan con tu prueba.css)
+=====================================*/
+:root {
+    --primary: #0d6efd; /* Azul principal */
+    --secondary: #6c757d; /* Gris secundario */
+    --warning: #ffc107; /* Amarillo para premios/destacados */
+    --success: #198754; /* Verde para certificaciones */
+    --danger: #dc3545; /* Rojo para eventos/alertas */
+}
+
+
+/*=====================================
+  1. BANNER COMBINADO
+=====================================*/
+.combined-banner {
+    /* Fondo con degradado que combina los colores de marca/premios */
+    background: linear-gradient(135deg, var(--primary), #004085, #ffc107);
+    height: 350px;
+    display: flex;
+    align-items: center;
+    color: white;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.4);
+}
+
+
+/*=====================================
+  2. SECCIÓN DE NOTICIAS (Tarjetas Verticales)
+=====================================*/
+.news-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%; 
+    display: flex;
+    flex-direction: column;
+}
+.news-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2) !important;
+}
+.news-card .card-img-top {
+    height: 220px; 
+    object-fit: cover; 
+}
+.news-card .card-body {
+    flex-grow: 1; 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+}
+
+
+/*=====================================
+  3. SECCIÓN DE CERTIFICACIONES (Tarjetas)
+=====================================*/
+.certification-card {
+    border: 3px solid var(--success);
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.certification-card:hover {
+    transform: scale(1.03); 
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25) !important;
+}
+
+
+/*=====================================
+  4. SECCIÓN DE EVENTOS (Tarjetas Horizontales)
+=====================================*/
+.event-card {
+    border-left: 8px solid var(--danger);
+    align-items: center;
+    transition: background-color 0.3s ease;
+}
+.event-card:hover {
+    background-color: #f8f9fa;
+}
+.event-date {
+    min-width: 90px;
+    padding: 1rem;
+}
+/* Media Query para móviles */
+@media (max-width: 768px) {
+    .event-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    .event-date {
+        margin-right: 0 !important;
+        margin-bottom: 10px;
+    }
+}
+
+:root {
+    --delizia-primary: #8d4924; /* Marrón o Dorado Oscuro */
+    --delizia-secondary: #c44535; /* Rojo Vino / Borgoña */
+    --delizia-text-light: #f5f5f5;
+    --delizia-bg-light: #f8f9fa;
+    --delizia-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    --delizia-transition: all 0.3s ease;
+}
+
+/* Título Principal */
+.text-delizia-accent {
+    color: var(--delizia-secondary) !important;
+}
+
+/* Contenedor del Contenido (Columna Derecha) */
+.delizia-content-area {
+    border-radius: 15px !important;
+    min-height: 450px;
+    box-shadow: var(--delizia-shadow) !important;
+}
+
+/* 1. ESTILOS DE LA PAGINACIÓN VERTICAL (Columna Izquierda) */
+
+.delizia-vertical-tabs {
+    background-color: white;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.delizia-vertical-tabs .nav-link {
+    text-align: left;
+    margin-bottom: 8px;
+    padding: 12px 15px;
+    color: var(--delizia-primary); /* Color de texto normal */
+    font-weight: bold;
+    border-radius: 8px;
+    transition: var(--delizia-transition);
+    border-left: 5px solid transparent;
+}
+
+.delizia-vertical-tabs .nav-link:hover {
+    background-color: var(--delizia-bg-light);
+    color: var(--delizia-secondary);
+    transform: translateX(3px);
+}
+
+.delizia-vertical-tabs .nav-link.active {
+    background-color: var(--delizia-secondary) !important;
+    color: white !important;
+    border-left: 5px solid var(--delizia-primary); /* Borde de acento llamativo */
+    box-shadow: 0 2px 10px rgba(196, 69, 53, 0.4);
+    transform: scale(1.05); /* Ligeramente más grande */
+}
+
+/* 2. ESTILOS DE LOS ITEMS DENTRO DEL CONTENIDO */
+
+.product-item-delizia {
+    border-bottom: 1px solid #eee;
+    margin-bottom: 15px;
+    transition: var(--delizia-transition);
+}
+
+.product-item-delizia:hover {
+    background-color: #fcfcfc;
+    border-radius: 5px;
+    transform: translateY(-2px);
+}
+
+/* 3. BOTÓN PRINCIPAL DE ACCIÓN */
+
+.btn-delizia-primary {
+    background-color: var(--delizia-primary);
+    color: white;
+    border: 2px solid var(--delizia-primary);
+    border-radius: 50px;
+    font-weight: 600;
+    transition: var(--delizia-transition);
+}
+
+.btn-delizia-primary:hover {
+    background-color: transparent;
+    color: var(--delizia-primary);
+    border-color: var(--delizia-primary);
+    transform: translateY(-1px);
+}
+
+

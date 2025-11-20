@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delizia Bolivia — Catálogo Máximo y Ofertas Exclusivas | El Sabor de Bolivia</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="prueba.css">
+    
+    <style>
+        /* Estilos para el buscador */
+        .search-form {
+            max-width: 300px;
+            width: 100%;
+            margin-right: 1rem; /* Espacio a la derecha en desktop */
+        }
+        .search-form .form-control {
+            height: 38px;
+        }
+        .search-form .btn {
+            height: 38px;
+        }
+        @media (max-width: 991.98px) {
+            .search-form {
+                max-width: none;
+                margin: 1rem 0 1rem 0 !important;
+                padding: 0 15px;
+            }
+        }
+        /* Estilos de la Vaquita y mensaje (Mantenido) */
+        .vaquita-message {
+            position: fixed;
+            bottom: 120px;
+            right: 20px;
+            background: var(--accent);
+            color: var(--secondary);
+            padding: 8px 15px;
+            border-radius: 10px 10px 0 10px;
+            font-weight: 600;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            z-index: 1000;
+            opacity: 0;
+            animation: fadeInBounce 1.5s forwards;
+            animation-delay: 1.5s;
+        }
+
+        @keyframes fadeInBounce {
+            0% { opacity: 0; transform: translateY(20px); }
+            50% { opacity: 1; transform: translateY(-5px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Estilo para el carrusel de encabezado (Mantenido) */
+        .header-carousel .carousel-item {
+            height: 450px; 
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* ESTILO EXTRA PARA LEGIBILIDAD EN FLIP-CARD */
+        .flip-back.bg-danger, .flip-back.bg-primary, .flip-back.bg-success {
+            color: white !important;
+            background-color: rgba(0, 0, 0, 0.8) !important;
+        }
+
+        .flip-back.bg-warning {
+            color: black !important;
+        }
+    </style>
+</head>
+<body>
+
+    <img src="img/vaquita.png" class="vaquita vaquita-dancing" alt="Vaquita animada bailando">
+    <div class="vaquita-message">
+        ¡Navega por nuestro gran catálogo! 🐮
+    </div>
+
+    <header class="container-fluid topbar py-3 shadow-sm">
+        <div class="container d-flex align-items-center justify-content-between">
+            <a href="prueba.html" class="d-flex align-items-center gap-3 text-decoration-none">
+                <div class="logo">
+                    <img src="img/delicia2.jpeg" alt="Delizia Logo" class="logo-img rounded-circle border-animated"> 
+                </div>
+                <div>
+                    <h1 class="brand-title m-0">Delizia Bolivia</h1>
+                    <div class="brand-sub">Catálogo de Productos</div>
+                </div>
+            </a>
+            
+            <nav class="navbar navbar-expand-lg">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+
+                    <form class="d-flex me-lg-4 search-form" role="search">
+                        <input class="form-control" type="search" placeholder="Buscar productos..." aria-label="Search" id="productSearchInput">
+                        <button class="btn btn-outline-primary ms-2" type="submit">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </form>
+                    <ul class="navbar-nav ms-auto gap-3">
+                        <li class="nav-item"><a class="nav-link" href="prueba.html">Inicio</a></li>
+                        
+                        <li class="nav-item"><a class="nav-link" href="catalogo.html">Catálogo</a></li> 
+                        
+                        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li> 
+                        <li class="nav-item"><a class="nav-link" href="historia.html">noticias</a></li> 
+                        
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div id="headerCarousel" class="carousel slide header-carousel mb-5" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#headerCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#headerCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#headerCarousel" data-bs-slide-to="2"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active" style="background-image: url('https://picsum.photos/1920/600/?random=1&blur=2');">
+                <div class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100 bg-primary-dark-opac">
+                    <h1 class="display-3 fw-bold text-white animate-fade-in">¡LECHE 2x1 EN CAJAS!</h1>
+                    <p class="lead text-white animate-fade-in delay-2">Frescura al mejor precio. ¡Stock limitado por esta semana!</p>
+                    <a href="#promociones" class="btn btn-warning btn-lg hover-pulse mt-3">Ver Detalle <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="carousel-item" style="background-image: url('https://picsum.photos/1920/600/?random=2&blur=2');">
+                <div class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100 bg-danger-dark-opac">
+                    <h1 class="display-3 fw-bold text-white animate-fade-in">NUEVOS SABORES DE HELADO</h1>
+                    <p class="lead text-white animate-fade-in delay-2">Prueba el sabor Açaí y Mango. ¡Fresa y Limón en Edición Limitada!</p>
+                    <a href="#productos" class="btn btn-danger btn-lg hover-3d mt-3">Comprar Ahora <i class="fas fa-ice-cream"></i></a>
+                </div>
+            </div>
+            <div class="carousel-item" style="background-image: url('https://picsum.photos/1920/600/?random=3&blur=2');">
+                <div class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100 bg-warning-dark-opac">
+                    <h1 class="display-3 fw-bold text-dark animate-fade-in">YOGURT GRIEGO AL 50% OFF</h1>
+                    <p class="lead text-dark animate-fade-in delay-2">Proteínas y beneficios para tu salud intestinal. ¡Aprovecha hoy!</p>
+                    <a href="#promociones" class="btn btn-primary btn-lg hover-3d mt-3">¡Descuento Aquí! <i class="fas fa-tags"></i></a>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#headerCarousel" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+        <button class="carousel-control-next" type="button" data-bs-target="#headerCarousel" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+    </div>
+
+    <section id="productos" class="container my-5 py-4">
+        <h2 class="text-center mb-5 section-title">Catálogo Completo de Productos Delizia <i class="fas fa-box-open text-primary-light"></i></h2>
+        <div class="row g-4" id="productos-list">
+            
+            <div class="col-lg-3 col-md-4 col-sm-6 producto-item" data-nombre="leche fresca uht">
+                <div class="card producto-card h-100 shadow hover-3d position-relative"><span class="pill-badge bg-info">CALCIO</span><img src="img/deliciale.jpg" class="card-img-top image-move-hover" alt="Leche Fresca"><div class="card-body text-center"><h5 class="card-title text-primary">Leche Fresca UHT (1L)</h5><p class="price">Bs. 8.00</p><a href="#" class="btn btn-primary hover-pulse">Detalles</a></div></div>
+            </div>
+            <div class="col-lg-3 col-md-4 col-sm-6 producto-item" data-nombre="yogurt natural griego">
+                <div class="card producto-card h-100 shadow hover-3d position-relative"><span class="pill-badge bg-warning">GRIEGO</span><img src="img/deliciay.jpeg" class="card-img-top image-move-hover" alt="Yogurt Natural"><div class="card-body text-center"><h5 class="card-title text-primary">Yogurt Natural (500g)</h5><p class="price">Bs. 10.00</p><a href="#" class="btn btn-primary hover-pulse">Detalles</a></div></div>
+            </div>
+            <div class="col-lg-3 col-md-4 col-sm-6 producto-item" data-nombre="queso criollo">
+                <div class="card producto-card h-100 shadow hover-3d position-relative"><span class="pill-badge bg-secondary">QUESO</span><img src="img/deliciaque.jpeg" class="card-img-top image-move-hover" alt="Queso Criollo"><div class="card-body text-center"><h5 class="card-title text-primary">Queso Criollo (500g)</h5><p class="price">Bs. 35.00</p><a href="#" class="btn btn-primary hover-pulse">Detalles</a></div></div>
+            </div>
+            <div class="col-lg-3 col-md-4 col-sm-6 producto-item" data-nombre="leche deslactosada light">
+                <div class="card producto-card h-100 shadow hover-3d position-relative"><span class="pill-badge bg-info">Light</span><img src="img/deliciades.jpeg"class="card-img-top image-move-hover" alt="Leche Light"><div class="card-body text-center"><h5 class="card-title text-primary">Leche Deslactosada</h5><p class="price">Bs. 9.50</p><a href="#" class="btn btn-primary hover-pulse">Detalles</a></div></div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-sm-6 producto-item" data-nombre="helado cappuccino gourmet">
+                <div class="card producto-card h-100 shadow hover-3d position-relative"><span class="pill-badge bg-danger">GOURMET</span><img src="img/deliciaca.jpeg" class="card-img-top image-move-hover" alt="Helado Cappuccino"><div class="card-body text-center"><h5 class="card-title text-primary">Helado Cappuccino (1L)</h5><p class="price">Bs. 15.00</p><a href="#" class="btn btn-primary hover-pulse">Detalles</a></div></div>
+            </div>
+            <div class="col-lg-3 col-md-4 col-sm-6 producto-item" data-nombre="helado de chocolate choco">
+                <div class="card producto-card h-100 shadow hover-3d position-relative"><span class="pill-badge bg-danger">CHOCO</span><img src="img/deliciacho.jpeg" class="card-img-top image-move-hover" alt="Helado Chocolate"><div class="card-body text-center"><h5 class="card-title text-primary">Helado de Chocolate (2L)</h5><p class="price">Bs. 18.00</p><a href="#" class="btn btn-primary hover-pulse">Detalles</a></div></div>
+            </div>
+            <div class="col-lg-3 col-md-4 col-sm-6 producto-item" data-nombre="ricoco sorbete coco vegano">
+                <div class="card producto-card h-100 shadow hover-3d position-relative"><span class="pill-badge bg-danger">VEGANO</span><img src="img/deliciacoco.jpeg" class="card-img-top image-move-hover" alt="Sorbete de Coco"><div class="card-body text-center"><h5 class="card-title text-primary">RiCoco (500ml)</h5><p class="price">Bs. 22.00</p><a href="#" class="btn btn-primary hover-pulse">Detalles</a></div></div>
+            </div>
+            <div class="col-lg-3 col-md-4 col-sm-6 producto-item" data-nombre="paletas de fruta">
+                <div class="card producto-card h-100 shadow hover-3d position-relative"><span class="pill-badge bg-danger">FRUTA</span><img src="img/deliciafru.jpeg" class="card-img-top image-move-hover" alt="Paletas de Fruta"><div class="card-body text-center"><h5 class="card-title text-primary">Paletas de Fruta x6</h5><p class="price">Bs. 12.00</p><a href="#" class="btn btn-primary hover-pulse">Detalles</a></div></div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-sm-6 producto-item" data-nombre="batido de frutilla proteina">
+                <div class="card producto-card h-100 shadow hover-3d position-relative"><span class="pill-badge bg-success">PROTEÍNA</span><img src="img/deliciaba.jpg" class="card-img-top image-move-hover" alt="Batido de Frutilla"><div class="card-body text-center"><h5 class="card-title text-primary">Batido de Frutilla (300ml)</h5><p class="price">Bs. 20.00</p><a href="#" class="btn btn-primary hover-pulse">Detalles</a></div></div>
+            </div>
+            <div class="col-lg-3 col-md-4 col-sm-6 producto-item" data-nombre="jugo de mango fruta">
+                <div class="card producto-card h-100 shadow hover-3d position-relative"><span class="pill-badge bg-success">FRUTA</span><img src="img/deliciama.jpeg" class="card-img-top image-move-hover" alt="Jugo de Mango"><div class="card-body text-center"><h5 class="card-title text-primary">Jugo de Mango (1L)</h5><p class="price">Bs. 18.00</p><a href="#" class="btn btn-primary hover-pulse">Detalles</a></div></div>
+            </div>
+            <div class="col-lg-3 col-md-4 col-sm-6 producto-item" data-nombre="jugo verde detox">
+                <div class="card producto-card h-100 shadow hover-3d position-relative"><span class="pill-badge bg-success">DETOX</span><img src="img/deliciadetox.jpeg" class="card-img-top image-move-hover" alt="Jugo Verde"><div class="card-body text-center"><h5 class="card-title text-primary">Jugo Verde Detox (500ml)</h5><p class="price">Bs. 25.00</p><a href="#" class="btn btn-primary hover-pulse">Detalles</a></div></div>
+            </div>
+            <div class="col-lg-3 col-md-4 col-sm-6 producto-item" data-nombre="refresco de tamarindo coctel">
+                <div class="card producto-card h-100 shadow hover-3d position-relative"><span class="pill-badge bg-success">COCTEL</span><img src="img/deliciatama.jpeg" class="card-img-top image-move-hover" alt="Refresco de Tamarindo"><div class="card-body text-center"><h5 class="card-title text-primary">Refresco de Tamarindo (1.5L)</h5><p class="price">Bs. 14.00</p><a href="#" class="btn btn-primary hover-pulse">Detalles</a></div></div>
+            </div>
+            
+            <div class="col-lg-3 col-md-4 col-sm-6 producto-item" data-nombre="mantequilla delizia">
+                <div class="card producto-card h-100 shadow hover-3d position-relative"><span class="pill-badge bg-secondary">MANTEQUILLA</span><img src="img/deliciamante.jpeg" class="card-img-top image-move-hover" alt="Mantequilla"><div class="card-body text-center"><h5 class="card-title text-primary">Mantequilla Delizia (200g)</h5><p class="price">Bs. 15.00</p><a href="#" class="btn btn-primary hover-pulse">Detalles</a></div></div>
+            </div>
+            <div class="col-lg-3 col-md-4 col-sm-6 producto-item" data-nombre="queso mozzarella">
+                <div class="card producto-card h-100 shadow hover-3d position-relative"><span class="pill-badge bg-secondary">QUESO</span><img src="img/deliciamoza.jpeg" class="card-img-top image-move-hover" alt="Mozzarella"><div class="card-body text-center"><h5 class="card-title text-primary">Queso Mozzarella (1 Kg)</h5><p class="price">Bs. 55.00</p><a href="#" class="btn btn-primary hover-pulse">Detalles</a></div></div>
+            </div>
+            <div class="col-lg-3 col-md-4 col-sm-6 producto-item" data-nombre="yogurt de durazno frutas">
+                <div class="card producto-card h-100 shadow hover-3d position-relative"><span class="pill-badge bg-warning">FRUTAS</span><img src="img/deliciafru.jpeg" class="card-img-top image-move-hover" alt="Yogurt Durazno"><div class="card-body text-center"><h5 class="card-title text-primary">Yogurt de Durazno (1L)</h5><p class="price">Bs. 11.50</p><a href="#" class="btn btn-primary hover-pulse">Detalles</a></div></div>
+            </div>
+            <div class="col-lg-3 col-md-4 col-sm-6 producto-item" data-nombre="leche saborizada choco niños">
+                <div class="card producto-card h-100 shadow hover-3d position-relative"><span class="pill-badge bg-info">NIÑOSi</span><img src="img/deliciavaquita.jpeg" class="card-img-top image-move-hover" alt="Leche Saborizada"><div class="card-body text-center"><h5 class="card-title text-primary">Leche Saborizada Choco (6uni)</h5><p class="price">Bs. 28.00</p><a href="#" class="btn btn-primary hover-pulse">Detalles</a></div></div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="promociones" class="container-fluid py-5 bg-light-blue">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title text-danger"><i class="fas fa-bullhorn me-2"></i>¡Promociones MAXI-EXCLUSIVAS del Mes!</h2>
+            <div class="row g-4 justify-content-center">
+                
+                <div class="col-lg-3 col-md-6"><div class="flip-card shadow-lg hover-glow"><div class="flip-inner"><div class="flip-front"><img src="img/deliciahelapro.jpeg" alt="Promo Helado"></div><div class="flip-back bg-danger text-white"><h5>Helados 2x1</h5><p class="flip-text">¡Válido para todos los potes pequeños y conos de helado!</p><a href="#" class="btn btn-light btn-sm mt-2 hover-pulse">¡Lo Quiero!</a></div></div></div></div>
+                <div class="col-lg-3 col-md-6"><div class="flip-card shadow-lg hover-glow"><div class="flip-inner"><div class="flip-front"><img src="img/delicialechepro.jpeg" alt="Promo Leche"></div><div class="flip-back bg-primary text-white"><h5>Láco Box -25%</h5><p class="flip-text">Ahorra 25% en la compra de nuestra caja de 12 litros de Leche UHT.</p><a href="#" class="btn btn-light btn-sm mt-2 hover-pulse">Comprar Caja</a></div></div></div></div>
+                <div class="col-lg-3 col-md-6"><div class="flip-card shadow-lg hover-glow"><div class="flip-inner"><div class="flip-front" style="background-color: #ffb703;"><img src="img/deliciaque.jpeg"><h5 class="text-dark">Queso 3x2</h5></div><div class="flip-back bg-warning text-dark"><h5>Quesos Maduros 3x2</h5><p class="flip-text">Lleva tres variedades de queso y te regalamos el de menor valor.</p><a href="#" class="btn btn-dark btn-sm mt-2 hover-pulse">Ver Quesos</a></div></div></div></div>
+                <div class="col-lg-3 col-md-6"><div class="flip-card shadow-lg hover-glow"><div class="flip-inner"><div class="flip-front" style="background-color: #2a9d8f;"><img src="img/deliciaba.jpg"><h5 class="text-white">Batidos Protein</h5></div><div class="flip-back bg-success text-white"><h5>Batidos Protein 50% OFF</h5><p class="flip-text">¡El segundo batido proteico a mitad de precio para tu rutina fitness!</p><a href="#" class="btn btn-light btn-sm mt-2 hover-pulse">Ver Sabores</a></div></div></div></div>
+
+                <div class="col-lg-3 col-md-6 mt-4"><div class="card card-destacada shadow-lg hover-3d position-relative h-100"><span class="badge-custom bg-warning">OFERTÓN</span><img src="img/deliciayo.jpeg" class="card-img-top" alt="Yogurt Promo"><div class="card-body text-center"><h5 class="card-title text-warning fw-bold">Yogurt 4x3</h5><p class="card-text text-muted">Lleva 4 botellas de yogurt bebible, ¡y paga solo 3!</p><a href="#" class="btn btn-outline-warning mt-2 hover-pulse">¡Aprovecha!</a></div></div></div>
+                <div class="col-lg-3 col-md-6 mt-4"><div class="card card-destacada shadow-lg hover-3d position-relative h-100"><span class="badge-custom bg-success">FRESCURA</span><img src="img/deliciajugopro.jpeg" class="card-img-top" alt="Bebidas Promo"><div class="card-body text-center"><h5 class="card-title text-success fw-bold">Batidos + Jugos 3x2</h5><p class="card-text text-muted">Combina tus batidos y jugos naturales. ¡La unidad más barata es gratis!</p><a href="#" class="btn btn-outline-success mt-2 hover-pulse">Ver Sabores</a></div></div></div>
+                <div class="col-lg-3 col-md-6 mt-4"><div class="card card-destacada shadow-lg hover-3d position-relative h-100"><span class="badge-custom bg-info">NIÑOS</span><img src="img/delicialechepro.jpeg" class="card-img-top" alt="Leche Saborizada"><div class="card-body text-center"><h5 class="card-title text-info fw-bold">Combo Lonchera Familiar</h5><p class="card-text text-muted">1 Leche de 1L + 6 Leches Saborizadas + 1 Yogurt.</p><a href="#" class="btn btn-outline-info mt-2 hover-pulse">Comprar Combo</a></div></div></div>
+                <div class="col-lg-3 col-md-6 mt-4"><div class="card card-destacada shadow-lg hover-3d position-relative h-100"><span class="badge-custom bg-primary">INVIERNO</span><img src="img/deliciafr.jpg" class="card-img-top" alt="Crema de Leche"><div class="card-body text-center"><h5 class="card-title text-primary fw-bold">Crema de Leche -15%</h5><p class="card-text text-muted">Perfecta para tus cremas y postres de temporada.</p><a href="#" class="btn btn-outline-primary mt-2 hover-pulse">Comprar</a></div></div></div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="recetas" class="container my-5 py-4">
+        <h2 class="text-center mb-5 section-title"><i class="fas fa-book-open me-2"></i>Recetas Delizia: ¡El Sabor de Bolivia en Casa!</h2>
+        <div class="row g-4">
+            
+            <div class="col-lg-3 col-md-4 col-sm-6"><div class="card blog-card shadow-sm hover-grow"><img src="img/api.jpeg" class="card-img-top" alt="Api Boliviano"><div class="card-body"><span class="badge bg-danger mb-2">Clásico Boliviano</span><h5 class="card-title text-secondary">Api Morado Cremoso</h5><p class="card-text text-muted">**Ingrediente Clave:** Leche Entera Delizia. Un desayuno tradicional del altiplano, caliente y nutritivo.</p><a href="#" class="read-more-link" data-bs-toggle="modal" data-bs-target="#recetaModal" data-receta-id="api">Ver receta <i class="fas fa-angle-right"></i></a></div></div></div>
+            <div class="col-lg-3 col-md-4 col-sm-6"><div class="card blog-card shadow-sm hover-grow"><img src="img/cuñape.jpeg" class="card-img-top" alt="Cuñape"><div class="card-body"><span class="badge bg-warning mb-2">Aperitivo</span><h5 class="card-title text-secondary">Cuñapé con Queso Criollo</h5><p class="card-text text-muted">**Ingrediente Clave:** Queso Criollo Delizia. El pan de yuca crujiente, perfecto para el café de la tarde.</p><a href="#" class="read-more-link" data-bs-toggle="modal" data-bs-target="#recetaModal" data-receta-id="cunape">Ver receta <i class="fas fa-angle-right"></i></a></div></div></div>
+            <div class="col-lg-3 col-md-4 col-sm-6"><div class="card blog-card shadow-sm hover-grow"><img src="img/batido.jpeg" class="card-img-top" alt="Licuado de Quinua"><div class="card-body"><span class="badge bg-primary mb-2">Saludable</span><h5 class="card-title text-secondary">Licuado de Quinua y Canela</h5><p class="card-text text-muted">**Ingrediente Clave:** Leche Deslactosada. Un batido energizante y nutritivo, ideal para comenzar el día.</p><a href="#" class="read-more-link" data-bs-toggle="modal" data-bs-target="#recetaModal" data-receta-id="quinua">Ver receta <i class="fas fa-angle-right"></i></a></div></div></div>
+            <div class="col-lg-3 col-md-4 col-sm-6"><div class="card blog-card shadow-sm hover-grow"><img src="img/maracuya.jpeg" class="card-img-top" alt="Cheesecake"><div class="card-body"><span class="badge bg-success mb-2">Postres</span><h5 class="card-title text-secondary">Cheesecake de Maracuyá Fácil</h5><p class="card-text text-muted">**Ingrediente Clave:** Yogurt Griego Delizia. El toque ácido y cremoso para un postre sin horno.</p><a href="#" class="read-more-link" data-bs-toggle="modal" data-bs-target="#recetaModal" data-receta-id="cheesecake">Ver receta <i class="fas fa-angle-right"></i></a></div></div></div>
+
+            <div class="col-lg-3 col-md-4 col-sm-6"><div class="card blog-card shadow-sm hover-grow"><img src="img/mani.jpeg" class="card-img-top" alt="Sopa de Maní"><div class="card-body"><span class="badge bg-primary-light mb-2">Tip de Cocina</span><h5 class="card-title text-secondary">El Secreto de la Sopa de Maní</h5><p class="card-text text-muted">**Ingrediente Clave:** Crema de Leche. Un tip para darle esa cremosidad perfecta a este plato paceño.</p><a href="#" class="read-more-link" data-bs-toggle="modal" data-bs-target="#recetaModal" data-receta-id="sopa-mani">Ver tip <i class="fas fa-angle-right"></i></a></div></div></div>
+            <div class="col-lg-3 col-md-4 col-sm-6"><div class="card blog-card shadow-sm hover-grow"><img src="img/dedos.jpeg" class="card-img-top" alt="Dedos de Mozzarella"><div class="card-body"><span class="badge bg-secondary mb-2">Aperitivo</span><h5 class="card-title text-secondary">Dedos de Queso Mozzarella</h5><p class="card-text text-muted">**Ingrediente Clave:** Queso Mozzarella (1 Kg). El snack crujiente y elástico que fascina a grandes y chicos.</p><a href="#" class="read-more-link" data-bs-toggle="modal" data-bs-target="#recetaModal" data-receta-id="mozzarella">Ver receta <i class="fas fa-angle-right"></i></a></div></div></div>
+            <div class="col-lg-3 col-md-4 col-sm-6"><div class="card blog-card shadow-sm hover-grow"><img src="img/panqueque.jpeg" class="card-img-top" alt="Panqueques"><div class="card-body"><span class="badge bg-info mb-2">Desayuno Fitness</span><h5 class="card-title text-secondary">Panqueques Protein de Frutilla</h5><p class="card-text text-muted">**Ingrediente Clave:** Batido de Frutilla. Desayuno alto en proteínas sin sacrificar el sabor.</p><a href="#" class="read-more-link" data-bs-toggle="modal" data-bs-target="#recetaModal" data-receta-id="panqueques">Ver receta <i class="fas fa-angle-right"></i></a></div></div></div>
+            <div class="col-lg-3 col-md-4 col-sm-6"><div class="card blog-card shadow-sm hover-grow"><img src="img/limon.jpeg" class="card-img-top" alt="Bebida Refrescante"><div class="card-body"><span class="badge bg-danger mb-2">Bebida</span><h5 class="card-title text-secondary">Limonada Cremosa Ultra Refrescante</h5><p class="card-text text-muted">**Ingrediente Clave:** Yogurt Natural. El secreto de la textura suave y el sabor inigualable.</p><a href="#" class="read-more-link" data-bs-toggle="modal" data-bs-target="#recetaModal" data-receta-id="limonada">Ver receta <i class="fas fa-angle-right"></i></a></div></div></div>
+
+        </div>
+    </section>
+    
+    <div class="modal fade" id="recetaModal" tabindex="-1" aria-labelledby="recetaModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title" id="recetaModalLabel"><i class="fas fa-utensils me-2"></i>Receta Completa</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <h4 id="modal-receta-titulo" class="text-secondary fw-bold mb-3"></h4>
+                    <img id="modal-receta-imagen" class="img-fluid rounded mb-3" alt="Imagen de la Receta">
+                    <p id="modal-receta-ingredientes" class="lead border-bottom pb-2 text-primary"></p>
+                    <h5 class="mt-4 text-warning"><i class="fas fa-fire me-2"></i>Instrucciones:</h5>
+                    <div id="modal-receta-instrucciones">
+                        </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <a href="#productos" class="btn btn-primary"><i class="fas fa-shopping-cart me-1"></i>Ver Productos Delizia</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer-delizia py-5 bg-secondary text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="img/delicia2.jpeg" alt="Delizia Logo" class="footer-logo rounded-circle me-3">
+                        <h4 class="text-primary-light m-0">Delizia Bolivia</h4>
+                    </div>
+                    <p class="text-white-50">Encuentra la frescura y el sabor boliviano que mereces en cada producto.</p>
+                    <p><i class="fas fa-map-marker-alt me-2 text-warning"></i> Av. Principal #123, Zona Industrial, La Paz</p>
+                    <p><i class="fas fa-phone me-2 text-warning"></i> (591) 2 272-1234</p>
+                </div>
+                <div class="col-md-6">
+                    <div class="row">
+                        <div class="col-6">
+                            <h5 class="text-primary-light mb-3">Enlaces Rápidos</h5>
+                            <ul class="list-unstyled">
+                               <ul class="list-unstyled">
+                                    <li><a href="prueba.html#nosotros" class="footer-link">Nosotros</a></li> 
+                                    <li><a href="promocion.html#promociones" class="footer-link">Promociones</a></li>
+                                </ul>
+                            </ul>
+                        </div>S
+                        <div class="col-6">
+                            <h5 class="text-primary-light mb-3">Síguenos</h5>
+                            <div class="social-icons-group">
+                                <a href="https://chat.whatsapp.com/Dtk2zSnXKoj3EwQ50F3h3y?mode=hqrt2" target="_blank" class="social-icon-link me-2"><i class="fab fa-whatsapp fa-2x"></i></a>
+                                <a href="https://www.facebook.com/share/19iDy7P1rP/" target="_blank" class="social-icon-link me-2"><i class="fab fa-facebook-f fa-2x"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center pt-4 mt-4 border-top border-white-50">
+                <p class="m-0 text-white-50">© 2025 Delizia Bolivia — Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // 1. Base de Datos de Recetas Bolivianas con Productos Delizia (Mismo código que proporcionaste)
+        const recetasData = {
+            'api': {
+                titulo: "Api Morado Cremoso y Caliente",
+                ingredientes: "Leche Entera Delizia (1L), Harina de maíz morado, Azúcar, Canela, Clavo de olor.",
+                instrucciones: [
+                    "Hierve la Leche Delizia con canela y clavo de olor.",
+                    "Disuelve la harina de maíz morado en media taza de agua fría y agrégala a la leche hirviendo, revolviendo constantemente para evitar grumos.",
+                    "Añade azúcar al gusto y cocina a fuego lento por 10 minutos hasta que espese y adquiera una textura cremosa.",
+                    "Sirve caliente, decorado con un poco de canela en polvo."
+                ],
+                imagen: 'https://via.placeholder.com/800x400/ef476f/ffffff?text=Api+Boliviano'
+            },
+            'cunape': {
+                titulo: "Cuñapé Clásico con Queso Criollo",
+                ingredientes: "Queso Criollo Delizia (200g rallado), Almidón de yuca (300g), Leche, Mantequilla Delizia, Huevo.",
+                instrucciones: [
+                    "Mezcla el almidón de yuca con el Queso Criollo Delizia rallado y una pizca de sal.",
+                    "Agrega la Mantequilla Delizia derretida, el huevo y poco a poco la leche hasta formar una masa suave y manejable.",
+                    "Forma bolitas de tamaño mediano y colócalas en una bandeja de horno.",
+                    "Hornea a 180°C (350°F) por 15 a 20 minutos o hasta que estén dorados y esponjosos."
+                ],
+                imagen: 'https://via.placeholder.com/800x400/ffc107/000000?text=Cuñape+Queso+Criollo'
+            },
+            'quinua': {
+                titulo: "Licuado de Quinua y Canela",
+                ingredientes: "Leche Deslactosada Delizia (1 taza), Quinua cocida (1/2 taza), Plátano (1), Miel, Canela en polvo.",
+                instrucciones: [
+                    "Lava y cuece la quinua siguiendo las instrucciones del paquete.",
+                    "En una licuadora, combina la Leche Deslactosada Delizia, la quinua cocida, el plátano y la miel.",
+                    "Licúa hasta obtener una mezcla homogénea y cremosa.",
+                    "Sirve inmediatamente en un vaso y espolvorea canela en polvo por encima."
+                ],
+                imagen: 'https://via.placeholder.com/800x400/00b4d8/ffffff?text=Licuado+Quinua+Saludable'
+            },
+            'cheesecake': {
+                titulo: "Cheesecake de Maracuyá (Sin Horno)",
+                ingredientes: "Yogurt Griego Delizia (400g), Leche Condensada, Jugo de Maracuyá, Galletas de vainilla, Mantequilla Delizia.",
+                instrucciones: [
+                    "Para la base, tritura las galletas y mézclalas con Mantequilla Delizia derretida. Presiona en el fondo de un molde.",
+                    "Para el relleno, bate el Yogurt Griego Delizia con la leche condensada y el jugo de maracuyá hasta que esté firme.",
+                    "Vierte el relleno sobre la base de galletas y refrigera por al menos 6 horas o hasta que esté completamente cuajado.",
+                    "Decora con pulpa de maracuyá fresca y disfruta."
+                ],
+                imagen: 'https://via.placeholder.com/800x400/e9c46a/000000?text=Cheesecake+Maracuya+Griego'
+            },
+            'sopa-mani': {
+                titulo: "Tip: El Secreto de la Sopa de Maní",
+                ingredientes: "Sopa de maní lista, Crema de Leche Delizia.",
+                instrucciones: [
+                    "Prepara la Sopa de Maní como acostumbras.",
+                    "Justo antes de servir, agrega una cucharada de Crema de Leche Delizia por plato. Esto le dará una textura más suave y cremosa, elevando el sabor del maní sin opacarlo."
+                ],
+                imagen: 'https://via.placeholder.com/800x400/f4a261/ffffff?text=Sopa+Mani+Tip+Crema'
+            },
+            'mozzarella': {
+                titulo: "Dedos de Queso Mozzarella Caseros",
+                ingredientes: "Queso Mozzarella Delizia (1 Kg), Huevo, Pan rallado, Harina, Aceite para freír.",
+                instrucciones: [
+                    "Corta el Queso Mozzarella en tiras gruesas.",
+                    "Pasa cada tira por harina, luego por huevo batido y finalmente por pan rallado. Repite el proceso de huevo y pan rallado para una cubierta más gruesa.",
+                    "Congela los dedos de queso por al menos 30 minutos.",
+                    "Fríe en aceite caliente hasta que estén dorados. Sirve con tu salsa favorita."
+                ],
+                imagen: 'https://via.placeholder.com/800x400/2a9d8f/ffffff?text=Dedos+Mozzarella+Crunchy'
+            },
+            'panqueques': {
+                titulo: "Panqueques Protein de Frutilla y Avena",
+                ingredientes: "Batido de Frutilla Delizia (200ml), Harina de avena (1 taza), Huevo (1), Polvo de hornear.",
+                instrucciones: [
+                    "En un bol, mezcla la harina de avena, el polvo de hornear y el huevo.",
+                    "Agrega el Batido de Frutilla Delizia lentamente, mezclando hasta obtener una masa homogénea. No mezcles demasiado.",
+                    "Vierte porciones de la mezcla en una sartén caliente ligeramente engrasada.",
+                    "Cocina hasta que aparezcan burbujas y voltea. Sirve con frutas frescas."
+                ],
+                imagen: 'https://via.placeholder.com/800x400/9d4edd/ffffff?text=Panqueques+Protein+Frutilla'
+            },
+            'limonada': {
+                titulo: "Limonada Cremosa Ultra Refrescante",
+                ingredientes: "Yogurt Natural Delizia (200g), Jugo de 4 limones, Azúcar al gusto, Agua fría, Hielo.",
+                instrucciones: [
+                    "En una licuadora, combina el jugo de limón, el agua, el azúcar y el hielo.",
+                    "Añade el Yogurt Natural Delizia y licúa por 10 segundos más (solo para integrar y no cortar el yogurt).",
+                    "Sirve inmediatamente. El yogurt le da una textura espesa y cremosa espectacular."
+                ],
+                imagen: 'https://via.placeholder.com/800x400/ffc300/000000?text=Limonada+Cremosa+Yogurt'
+            },
+            
+        };
+
+        // 2. Lógica para mostrar la receta en el Modal (Modificado para usar Bullets)
+        document.addEventListener('DOMContentLoaded', () => {
+            const recetaModal = document.getElementById('recetaModal');
+            recetaModal.addEventListener('show.bs.modal', event => {
+                const button = event.relatedTarget;
+                const recetaId = button.getAttribute('data-receta-id');
+                const data = recetasData[recetaId];
+
+                if (data) {
+                    document.getElementById('modal-receta-titulo').textContent = data.titulo;
+                    document.getElementById('modal-receta-imagen').src = data.imagen;
+                    document.getElementById('modal-receta-ingredientes').textContent = `Ingredientes Clave: ${data.ingredientes}`;
+
+                    // Construye la lista de instrucciones
+                    const instruccionesDiv = document.getElementById('modal-receta-instrucciones');
+                    instruccionesDiv.innerHTML = '';
+                    const ul = document.createElement('ul');
+                    data.instrucciones.forEach(instruccion => {
+                        const li = document.createElement('li');
+                        li.textContent = instruccion;
+                        ul.appendChild(li);
+                    });
+                    instruccionesDiv.appendChild(ul);
+                }
+            });
+            
+            // 3. Lógica del Buscador de Productos
+            const searchInput = document.getElementById('productSearchInput');
+            const productList = document.getElementById('productos-list');
+            const productItems = productList.querySelectorAll('.producto-item');
+            
+            // Función de filtrado
+            const filterProducts = (query) => {
+                const lowerCaseQuery = query.toLowerCase().trim();
+                
+                productItems.forEach(item => {
+                    const productName = item.getAttribute('data-nombre');
+                    
+                    if (productName.includes(lowerCaseQuery) || lowerCaseQuery === "") {
+                        // Muestra el producto
+                        item.style.display = 'block';
+                    } else {
+                        // Oculta el producto
+                        item.style.display = 'none';
+                    }
+                });
+            };
+
+            // Evento para el buscador (busca mientras escribes)
+            searchInput.addEventListener('input', (event) => {
+                filterProducts(event.target.value);
+            });
+
+            // Previene el envío del formulario al presionar Enter en el buscador
+            document.querySelector('.search-form').addEventListener('submit', (event) => {
+                event.preventDefault();
+                filterProducts(searchInput.value); // Ejecuta el filtro si presionan enter
+            });
+        });
+    </script>
+</body>
+</html>

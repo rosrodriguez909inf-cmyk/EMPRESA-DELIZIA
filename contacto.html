@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto y Ubicaciones Delizia Bolivia | Puntos de Venta y Soporte</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="prueba.css">
+
+    <style>
+        .contact-banner {
+            background-image: url('https://picsum.photos/1920/400/?random=5&blur=2'); /* Imagen de fondo simulada */
+            background-size: cover;
+            background-position: center;
+            height: 300px;
+            position: relative;
+            z-index: 1;
+        }
+        .contact-banner::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.4); /* Capa oscura para mejor legibilidad */
+            z-index: -1;
+        }
+        .text-white-75 {
+            color: rgba(255, 255, 255, 0.75) !important;
+        }
+        .map-responsive {
+            height: 400px; /* Altura ajustada para la visualización del mapa */
+        }
+        .map-responsive iframe {
+            width: 100%;
+            height: 100%;
+        }
+        .agency-card {
+            border-left: 5px solid #0d6efd; /* Color primario de Bootstrap (azul) */
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .agency-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        .nav-tabs .nav-link {
+            color: #6c757d; /* Texto de pestañas inactivas */
+            border-color: transparent;
+        }
+        .nav-tabs .nav-link.active {
+            font-weight: bold;
+            color: #ffc107; /* Color de acento para la pestaña activa (warning) */
+            border-color: #0d6efd #0d6efd transparent !important; /* Borde superior e inferior primario */
+        }
+    </style>
+</head>
+<body>
+
+    <img src="img/vaquita.png" class="vaquita vaquita-dancing" alt="Vaquita animada bailando">
+    <div class="vaquita-message">
+        ¡Contáctanos por tu canal favorito! 💬
+    </div>
+
+    <header class="container-fluid topbar py-3 shadow-sm">
+        <div class="container d-flex align-items-center justify-content-between">
+            <a href="index.html" class="d-flex align-items-center gap-3 text-decoration-none">
+                <div class="logo">
+                    <img src="img/delicia2.jpeg" alt="Delizia Logo" class="logo-img rounded-circle border-animated"> 
+                </div>
+                <div>
+                    <h1 class="brand-title m-0">Delizia Bolivia</h1>
+                    <div class="brand-sub">Contacto y Ubicaciones</div>
+                </div>
+            </a>
+            <nav class="navbar navbar-expand-lg">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+  <ul class="navbar-nav ms-auto gap-3">
+<li class="nav-item"><a class="nav-link" href="prueba.html">Inicio</a></li>
+ <li class="nav-item"><a class="nav-link" href="promocion.html">Catálogo</a></li>
+<li class="nav-item"><a class="nav-link active" href="contacto.html">Contacto</a></li>
+<li class="nav-item"><a class="nav-link" href="historia.html">noticias</a></li> 
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="contact-banner d-flex align-items-center justify-content-center mb-5">
+        <div class="text-center p-4">
+            <h1 class="display-4 fw-bold text-white">¿Necesitas Ayuda? ¡Contáctanos!</h1>
+            <p class="lead text-white-75">Soporte, ventas mayoristas, o encuentra tu punto de venta más cercano.</p>
+        </div>
+    </div>
+    
+    <section id="ubicaciones" class="container my-5 py-4">
+        <div class="row">
+            <div class="col-lg-6 mb-4 mb-lg-0">
+                <h2 class="section-title text-start mb-4"><i class="fas fa-map-marker-alt me-2 text-danger"></i>Nuestra Ubicación Principal</h2>
+                <p class="lead">Visita nuestra oficina central para atención a distribuidores y ventas mayoristas.</p>
+                
+                <div class="card p-3 shadow-sm contact-info-card">
+                    <h5 class="text-primary fw-bold">Oficina Central Delizia (Simulado)</h5>
+                    <p class="m-0"><i class="fas fa-globe me-2 text-accent"></i> **Dirección:** Av. Principal #123, Zona Industrial, La Paz - Bolivia.</p>
+                    <p class="m-0"><i class="fas fa-phone me-2 text-accent"></i> **Teléfono:** (591) 2 272-1234 (Horario de Oficina)</p>
+                    <p class="m-0"><i class="fas fa-envelope me-2 text-accent"></i> **Email:** info@delizia.com.bo</p>
+                </div>
+            </div>
+            
+            <div class="col-lg-6">
+                 <div class="map-responsive shadow-lg rounded-3 overflow-hidden">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15309.873539869688!2d-68.16335359419137!3d-16.52735414631378!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x915f2066f113824f%3A0x6334691e8470a1c2!2sDelizia!5e0!3m2!1ses-419!2sbo!4v1700445667367!5m2!1ses-419!2sbo" 
+                            width="100%" height="450" style="border:0;" 
+                            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+<a href="https://maps.app.goo.gl/JXtSLmPn9u8AnQNGA?g_st=aw" target="_blank" class="social-icon-link me-2"><i class="fab fa-whatsapp fa-2x"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="agencias" class="container my-5 py-5 bg-light rounded-3 shadow">
+        <h2 class="section-title text-center mb-5"><i class="fas fa-store me-2 text-warning"></i>Nuestras Agencias y Sucursales</h2>
+        <p class="lead text-center mb-5 text-muted">Encuentra tu punto de venta Delizia más cercano en las principales ciudades de Bolivia. ¡Atención de 8:00 a 18:00!</p>
+
+        <ul class="nav nav-tabs justify-content-center mb-4" id="cityTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="lapaz-tab" data-bs-toggle="tab" data-bs-target="#lapaz" type="button" role="tab" aria-controls="lapaz" aria-selected="true"><i class="fas fa-mountain me-2"></i>La Paz</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="santacruz-tab" data-bs-toggle="tab" data-bs-target="#santacruz" type="button" role="tab" aria-controls="santacruz" aria-selected="false"><i class="fas fa-sun me-2"></i>Santa Cruz</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="cochabamba-tab" data-bs-toggle="tab" data-bs-target="#cochabamba" type="button" role="tab" aria-controls="cochabamba" aria-selected="false"><i class="fas fa-leaf me-2"></i>Cochabamba</button>
+            </li>
+        </ul>
+
+        <div class="tab-content" id="cityTabsContent">
+            
+            <div class="tab-pane fade show active" id="lapaz" role="tabpanel" aria-labelledby="lapaz-tab">
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="card agency-card shadow-sm p-3 h-100">
+                            <h5 class="text-primary fw-bold"><i class="fas fa-location-arrow me-2"></i>Agencia El Alto - Satélite</h5>
+                            <p class="text-muted m-0">Av. Satélite, esq. Calle 5, Nro. 450 (Frente al Teleférico Azul).</p>
+                            <small class="text-success"><i class="fas fa-truck me-1"></i> Punto de recojo y distribución.</small>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card agency-card shadow-sm p-3 h-100">
+                            <h5 class="text-primary fw-bold"><i class="fas fa-location-arrow me-2"></i>Sucursal Miraflores</h5>
+                            <p class="text-muted m-0">Calle Panamá, entre Av. Saavedra y Calle Landaeta, Nro. 2300.</p>
+                            <small class="text-success"><i class="fas fa-cube me-1"></i> Stock completo de helados y lácteos.</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-pane fade" id="santacruz" role="tabpanel" aria-labelledby="santacruz-tab">
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="card agency-card shadow-sm p-3 h-100">
+                            <h5 class="text-primary fw-bold"><i class="fas fa-location-arrow me-2"></i>Agencia Central - 4to Anillo (Simulado)</h5>
+                            <p class="text-muted m-0">Av. Cristo Redentor, 4to Anillo (Zona Equipetrol), Nro. 5800.</p>
+                            <small class="text-success"><i class="fas fa-truck me-1"></i> Gran centro de distribución regional.</small>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card agency-card shadow-sm p-3 h-100">
+                            <h5 class="text-primary fw-bold"><i class="fas fa-location-arrow me-2"></i>Sucursal La Pampa (Simulado)</h5>
+                            <p class="text-muted m-0">Barrio La Pampa, Calle Guarayos, Nro. 120 (Cerca del Mercado Los Pozos).</p>
+                            <small class="text-success"><i class="fas fa-cube me-1"></i> Ideal para minoristas de la zona.</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-pane fade" id="cochabamba" role="tabpanel" aria-labelledby="cochabamba-tab">
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="card agency-card shadow-sm p-3 h-100">
+                            <h5 class="text-primary fw-bold"><i class="fas fa-location-arrow me-2"></i>Agencia Céntrica - El Prado (Simulado)</h5>
+                            <p class="text-muted m-0">Av. El Prado, a media cuadra de la Plaza Colón, Nro. 105.</p>
+                            <small class="text-success"><i class="fas fa-truck me-1"></i> La agencia más accesible para el público general.</small>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card agency-card shadow-sm p-3 h-100">
+                            <h5 class="text-primary fw-bold"><i class="fas fa-location-arrow me-2"></i>Sucursal Quillacollo (Simulado)</h5>
+                            <p class="text-muted m-0">Av. Blanco Galindo, km 12 (Referencia: cerca del cruce a Vinto).</p>
+                            <small class="text-success"><i class="fas fa-cube me-1"></i> Enfoque en distribución del Valle Bajo.</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <hr class="my-5">
+
+    <section id="formulario" class="container py-4">
+        
+            </div>
+        </div>
+    </section>
+
+    <section id="redes" class="container py-5 text-center bg-light-blue mt-5">
+        <h2 class="section-title mb-4"><i class="fas fa-hands-helping me-2 text-accent"></i>Canales de Atención Rápida</h2>
+        <p class="lead mb-5 text-muted">Contáctanos al instante por nuestras redes. ¡Ideal para pedidos y dudas cortas!</p>
+        
+        <div class="d-flex justify-content-center flex-wrap gap-5">
+            <a href="https://wa.me/591XXXXXXXX" target="_blank" class="contact-icon-card text-success shadow hover-grow p-4">
+                <i class="fab fa-whatsapp fa-3x"></i>
+                <h5 class="mt-3 mb-0 text-success">Chat WhatsApp</h5>
+                <small class="text-muted">¡Respuesta inmediata!</small>
+            </a>
+            
+            <a href="#" target="_blank" class="contact-icon-card text-primary shadow hover-grow p-4">
+                <i class="fab fa-facebook-f fa-3x"></i>
+                <h5 class="mt-3 mb-0 text-primary">Mensaje Facebook</h5>
+               
+            </a>
+        </div>
+    </section>
+
+    <footer class="footer-delizia py-5 bg-secondary text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="img/delicia2.jpeg" alt="Delizia Logo" class="footer-logo rounded-circle me-3">
+                        <h4 class="text-primary-light m-0">Delizia Bolivia</h4>
+                    </div>
+                    <p class="text-white-50">Encuentra la frescura y el sabor boliviano que mereces en cada producto.</p>
+                    <p><i class="fas fa-map-marker-alt me-2 text-warning"></i> Av. Principal #123, Zona Industrial, La Paz</p>
+                    <p><i class="fas fa-phone me-2 text-warning"></i> (591) 2 272-1234</p>
+                </div>
+                <div class="col-md-6">
+                    <div class="row">
+                        <div class="col-6">
+                            <h5 class="text-primary-light mb-3">Enlaces Rápidos</h5>
+                            <ul class="list-unstyled">
+                                <li><a href="index.html#nosotros" class="footer-link">Nosotros</a></li>
+                                <li><a href="catalogo.html#promociones" class="footer-link">Promociones</a></li>
+                                <li><a href="index.html#servicios" class="footer-link">Delivery y Mayoristas</a></li>
+                                <li><a href="catalogo.html#recetas" class="footer-link">Recetas Delizia</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-6">
+ <h5 class="text-primary-light mb-3">Síguenos</h5>
+                            <div class="social-icons-group">
+<a href="https://chat.whatsapp.com/Dtk2zSnXKoj3EwQ50F3h3y?mode=hqrt2" target="_blank" class="social-icon-link me-2"><i class="fab fa-whatsapp fa-2x"></i></a>
+                                <a href="https://www.facebook.com/share/19iDy7P1rP/" target="_blank" class="social-icon-link me-2"><i class="fab fa-facebook-f fa-2x"></i></a></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center pt-4 mt-4 border-top border-white-50">
+                <p class="m-0 text-white-50">© 2025 Delizia Bolivia — Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>

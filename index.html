@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delizia Bolivia — Lácteos y Helados | Inicio</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="prueba.css">
+</head>
+
+<body>
+    <header class="container-fluid topbar py-3 shadow-sm">
+        <div class="container d-flex align-items-center justify-content-between">
+            <a href="promocion.html" class="d-flex align-items-center gap-3 text-decoration-none">
+                <div class="logo">
+                    <img src="img/delicia2.jpeg" alt="Delizia Logo" class="logo-img rounded-circle border-animated"> 
+                </div>
+                <div>
+                    <h1 class="brand-title m-0">Delizia Bolivia</h1>
+                    <div class="brand-sub">Sabor con calidad boliviana</div>
+                </div>
+            </a>
+            
+            <nav class="navbar navbar-expand-lg">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    
+                    <form class="d-flex me-lg-4 search-form" role="search" onsubmit="return handleSearch(event)">
+                        <input class="form-control" type="search" id="searchInput" placeholder="Buscar productos..." aria-label="Search">
+                        <button class="btn btn-outline-primary ms-2" type="submit">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </form>
+                    <ul class="navbar-nav ms-auto gap-3">
+                        <li class="nav-item"><a class="nav-link" href="prueba.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="promocion.html">Catálogo</a></li> 
+                        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li> 
+                        <li class="nav-item"><a class="nav-link" href="noticias.html">noticias</a></li> 
+                        <li class="nav-item">
+                            <div class="nav-link text-warning fw-bold">
+                                👀 Visitas: <span id="contador">0</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <header class="hero d-flex align-items-center text-white text-center">
+        <div class="container">
+            <img src="img/delicia.jpeg">
+            <h1 class="display-3 fw-bold animate-fade-in">Bienvenidos a Delizia Bolivia</h1>
+            <p class="lead animate-fade-in delay-2">Lácteos, Helados y Bebidas Naturales con calidad boliviana.</p>
+            <a href="#catalogo" class="btn btn-light btn-lg hero-btn mt-3 animate-fade-in delay-4 hover-3d">
+                Ver Productos <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </header>
+    
+    <div id="carouselDelizia" class="carousel slide container my-5" data-bs-ride="carousel">
+        <div class="carousel-inner rounded shadow-lg">
+            <div class="carousel-item active"><img src="img/delicial.webp" class="d-block w-100 carousel-img image-scale-hover" alt="Leche fresca y Helados"></div>
+            <div class="carousel-item"><img src="img/delicia10.jpeg" class="d-block w-100 carousel-img image-scale-hover" alt="Familia Delizia"></div>
+            <div class="carousel-item"><img src="img/deliciaj.webp" class="d-block w-100 carousel-img image-scale-hover" alt="Productos Naturales"></div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselDelizia" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselDelizia" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <section id="nosotros" class="container my-5 py-5 bg-white rounded shadow-lg">
+        <h2 class="text-center mb-5 section-title">Nuestra Historia y Compromiso</h2>
+        <div class="row align-items-center">
+            <div class="col-md-6 mb-4 mb-md-0">
+                <img src="img/delicia3.jpeg" class="img-fluid rounded shadow-lg image-move-hover" alt="Fábrica de Delizia">
+            </div>
+            <div class="col-md-6">
+                <h3 class="category-title text-primary-light">Misión</h3>
+                <p class="lead text-muted">Ser la marca líder en el mercado boliviano, ofreciendo productos lácteos, helados y bebidas naturales de la más alta calidad, frescura y sabor, contribuyendo al bienestar de nuestros consumidores.</p>
+                <h3 class="category-title text-primary-light mt-4">Visión</h3>
+                <p class="text-muted">Expandir nuestro legado de sabor y nutrición a cada rincón de Bolivia, innovando constantemente para crear momentos de felicidad y promover un estilo de vida saludable.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="container my-5">
+        <h2 class="text-center mb-4 section-title">Productos Destacados</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card card-destacada hover-3d shadow-lg">
+                    <span class="badge-custom bg-danger">¡Nuevo!</span>
+                    <img src="img/deliciah.webp" class="card-img-top" alt="Helados Delizia">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Helados Gourmet</h5>
+                        <p class="card-text text-muted">La cremosidad inigualable con sabores exóticos y de temporada.</p>
+                        <a href="#catalogo" class="btn btn-sm btn-outline-primary mt-2 hover-pulse">Explorar</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card card-destacada hover-3d shadow-lg">
+                    <span class="badge-custom bg-success">Orgánico</span>
+                    <img src="img/delicial.webp" class="card-img-top" alt="Leche y Lácteos">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Lácteos Frescos</h5>
+                        <p class="card-text text-muted">Leche y yogurt con altos estándares de nutrición y frescura.</p>
+                        <a href="#catalogo" class="btn btn-sm btn-outline-primary mt-2 hover-pulse">Comprar</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card card-destacada hover-3d shadow-lg">
+                    <span class="badge-custom bg-warning">Energy</span>
+                    <img src="img/deliciaj.webp" class="card-img-top" alt="Bebidas Naturales">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Bebidas Naturales</h5>
+                        <p class="card-text text-muted">Batidos y jugos 100% naturales, sin conservantes.</p>
+                        <a href="#catalogo" class="btn btn-sm btn-outline-primary mt-2 hover-pulse">Ver Sabores</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container-fluid py-5 bg-light-blue" id="testimonios">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title">Lo que dicen nuestros Clientes <i class="fas fa-heart text-danger"></i></h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="testimonial-card p-4 rounded shadow bg-white hover-shake">
+                         <img src="img/delicia6.jpeg" alt="Cliente" class="avatar-circular mb-3">
+                         <p class="fst-italic">"Los helados de Delizia son los mejores de Bolivia. ¡Sabor auténtico y cremosidad! Siempre los elijo para mis fiestas."</p>
+                         <h6 class="fw-bold text-primary">- María S., La Paz</h6>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card p-4 rounded shadow bg-white hover-shake">
+                        <img src="img/deliciale.jpg" alt="Cliente" class="avatar-circular mb-3">
+                        <p class="fst-italic">"La leche fresca siempre llega a tiempo con el delivery. Calidad garantizada para toda la familia. ¡Excelente servicio!"</p>
+                        <h6 class="fw-bold text-primary">- Carlos R., Santa Cruz</h6>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card p-4 rounded shadow bg-white hover-shake">
+                        <img src="img/deliciaju.jpeg" alt="Cliente" class="avatar-circular mb-3">
+                        <p class="fst-italic">"Me encanta la variedad de jugos naturales. Son la opción perfecta y saludable para las mañanas. ¡Mi favorito es el de Mango!"</p>
+                        <h6 class="fw-bold text-primary">- Ana V., Cochabamba</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container my-5 py-4 bg-light rounded shadow-sm">
+        <h2 class="text-center mb-4 section-title">¿Por qué elegir Delizia?</h2>
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="accordion" id="accordionDelizia">
+                    <div class="accordion-item"><h2 class="accordion-header" id="headingOne"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"><i class="fas fa-certificate me-3 text-primary"></i>**Calidad 100% boliviana** - De la vaca a tu mesa.</button></h2><div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionDelizia"><div class="accordion-body">Empleamos procesos de control riguroso y solo utilizamos ingredientes locales frescos y naturales, garantizando la pureza en cada producto.</div></div></div>
+                    <div class="accordion-item"><h2 class="accordion-header" id="headingTwo"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo"><i class="fas fa-lightbulb me-3 text-warning"></i>**Innovación en sabores** - Siempre algo nuevo.</button></h2><div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionDelizia"><div class="accordion-body">Nuestro equipo de desarrollo trabaja constantemente en nuevas recetas y combinaciones que se adaptan a las tendencias de sabor globales y locales.</div></div></div>
+                    <div class="accordion-item"><h2 class="accordion-header" id="headingThree"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree"><i class="fas fa-headset me-3 text-success"></i>**Soporte al cliente** - Listo para ayudarte.</button></h2><div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionDelizia"><div class="accordion-body">Si tienes dudas sobre un pedido o producto, nuestro equipo de atención está disponible vía WhatsApp y teléfono para una respuesta rápida y efectiva.</div></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="catalogo" class="container my-5 py-4">
+        <h2 class="text-center mb-5 section-title">Catálogo de Productos y Promociones</h2>
+        
+        <div id="catalogo-productos">
+            <h3 class="category-title text-primary"><i class="fas fa-cheese me-2"></i>Lácteos</h3>
+            <div class="row g-3 mb-5">
+                <div class="col-md-3 producto-item">
+                    <div class="card producto-card h-100 position-relative">
+                        <span class="pill-badge bg-info">CALCIO</span>
+                        <img src="img/deliciale.jpg" class="card-img-top image-move-hover" alt="Leche Delizia">
+                        <div class="card-body text-center">
+                            <h5>Leche Entera (1L)</h5>
+                            <span class="price">Bs. 8.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 producto-item">
+                    <div class="card producto-card h-100 position-relative">
+                        <span class="pill-badge bg-warning">GRIEGO</span>
+                        <img src="img/deliciayo.jpeg" class="card-img-top image-move-hover" alt="Yogurt">
+                        <div class="card-body text-center">
+                            <h5>Yogurt Griego (500g)</h5>
+                            <span class="price">Bs. 10.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 producto-item">
+                    <div class="card producto-card h-100 position-relative">
+                        <span class="pill-badge bg-danger">PROTEÍNA</span>
+                        <img src="img/deliciaba.jpg" class="card-img-top image-move-hover" alt="Batido">
+                        <div class="card-body text-center">
+                            <h5>Batido Frutilla (300ml)</h5>
+                            <span class="price">Bs. 20.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 producto-item">
+                    <div class="card producto-card h-100 position-relative">
+                        <span class="pill-badge bg-primary">NATURAL</span>
+                        <img src="img/deliciaju.jpeg" class="card-img-top image-move-hover" alt="Jugo Natural">
+                        <div class="card-body text-center">
+                            <h5>Jugo de Mango (1L)</h5>
+                            <span class="price">Bs. 18.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 producto-item">
+                    <div class="card producto-card h-100 position-relative">
+                        <span class="pill-badge bg-success">NUEVO</span>
+                        <img src="img/deliciah.webp" class="card-img-top image-move-hover" alt="Helado de Chocolate">
+                        <div class="card-body text-center">
+                            <h5>Helado de Chocolate</h5>
+                            <span class="price">Bs. 12.00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 producto-item">
+                    <div class="card producto-card h-100 position-relative">
+                        <span class="pill-badge bg-warning">LIGHT</span>
+                        <img src="img/deliciayo.jpeg" class="card-img-top image-move-hover" alt="Yogurt Light">
+                        <div class="card-body text-center">
+                            <h5>Yogurt Light (1L)</h5>
+                            <span class="price">Bs. 9.50</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="d-flex justify-content-center mt-5">
+                <nav aria-label="Navegación de productos">
+                    <ul class="pagination" id="pagination-controls">
+                        </ul>
+                </nav>
+            </div>
+        </div>
+
+        
+        <hr>
+
+        <h3 class="text-center mb-4 category-title text-danger"><i class="fas fa-tags me-2"></i>¡Promociones del Mes!</h3>
+        <div class="row g-4">
+            <div class="col-md-4"><div class="flip-card shadow-lg hover-glow"><div class="flip-inner"><div class="flip-front"><img src="img/deliciahelapro.jpeg" alt="Promo Helado"></div><div class="flip-back bg-danger text-white"><h5>Helados 2x1</h5><p class="flip-text">¡Aprovecha nuestra promoción especial en todos los sabores de cono!</p><a href="#" class="btn btn-light btn-sm mt-2 hover-pulse">Ver Detalles</a></div></div></div></div>
+            <div class="col-md-4"><div class="flip-card shadow-lg hover-glow"><div class="flip-inner"><div class="flip-front"><img src="img/delicialechepro.jpeg" alt="Promo Leche"></div><div class="flip-back bg-primary text-white"><h5>Leche Bs.8 <i class="fas fa-arrow-right"></i> Bs.5</h5><p class="flip-text">Descuento exclusivo por tiempo limitado en caja de 12 unidades.</p><a href="#" class="btn btn-light btn-sm mt-2 hover-pulse">Comprar Ahora</a></div></div></div></div>
+            <div class="col-md-4"><div class="flip-card shadow-lg hover-glow"><div class="flip-inner"><div class="flip-front"><img src="img/deliciajugopro.jpeg" alt="Promo Bebida"></div><div class="flip-back bg-success text-white"><h5>Bebidas Naturales 3x2</h5><p class="flip-text">¡Llévate 3 jugos o batidos por el precio de 2!</p><a href="#" class="btn btn-light btn-sm mt-2 hover-pulse">Ir a Bebidas</a></div></div></div></div>
+        </div>
+    </section>
+
+    <section id="blog" class="container my-5 py-4">
+        <h2 class="text-center mb-5 section-title">Noticias y Recetas Delizia</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card blog-card shadow-sm hover-grow">
+                    <img src="img/deliciayo.jpeg" class="card-img-top" alt="Receta de Postre">
+                    <div class="card-body">
+                        <span class="badge bg-primary mb-2">Recetas</span>
+                        <h5 class="card-title text-secondary">Postre Fácil con Yogurt Griego Delizia</h5>
+                        <p class="card-text text-muted">Aprende a preparar un postre saludable y rápido en menos de 10 minutos...</p>
+                        <a href="#" class="read-more-link">Leer más <i class="fas fa-angle-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card blog-card shadow-sm hover-grow">
+                    <img src="img/deliciaiso.jpeg" class="card-img-top" alt="Noticia Certificación">
+                    <div class="card-body">
+                        <span class="badge bg-success mb-2">Noticias</span>
+                        <h5 class="card-title text-secondary">Certificación ISO 9001: Calidad garantizada</h5>
+                        <p class="card-text text-muted">Hemos renovado nuestra certificación, confirmando nuestro compromiso con la excelencia...</p>
+                        <a href="#" class="read-more-link">Leer más <i class="fas fa-angle-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card blog-card shadow-sm hover-grow">
+                    <img src="img/deliciava.jpeg" class="card-img-top" alt="Ganadería">
+                    <div class="card-body">
+                        <span class="badge bg-warning mb-2">Campo</span>
+                        <h5 class="card-title text-secondary">Apoyando a la Ganadería Boliviana</h5>
+                        <p class="card-text text-muted">Nuestro compromiso con los productores locales y la sostenibilidad...</p>
+                        <a href="#" class="read-more-link">Leer más <i class="fas fa-angle-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios" class="container-fluid py-5 bg-light-blue">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title">Nuestros Servicios Adicionales</h2>
+            <div class="row text-center">
+                <div class="col-md-4 mb-4"><div class="service-box p-4 rounded shadow-sm hover-pulse"><i class="fas fa-shipping-fast fa-3x text-primary mb-3"></i><h4 class="text-secondary">Delivery Rápido</h4><p class="text-muted">Entregamos tus productos frescos en 24 horas dentro del eje troncal de Bolivia.</p></div></div>
+                <div class="col-md-4 mb-4"><div class="service-box p-4 rounded shadow-sm hover-pulse"><i class="fas fa-store fa-3x text-primary mb-3"></i><h4 class="text-secondary">Puntos de Venta</h4><p class="text-muted">Encuéntranos en todos los supermercados y tiendas de barrio a nivel nacional.</p></div></div>
+                <div class="col-md-4 mb-4"><div class="service-box p-4 rounded shadow-sm hover-pulse"><i class="fas fa-handshake fa-3x text-primary mb-3"></i><h4 class="text-secondary">Venta a Mayoristas</h4><p class="text-muted">Precios especiales y logística para restaurantes, hoteles y negocios grandes.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="delizia-products-tabs" class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center fw-bold display-5 mb-5 text-delizia-accent">Descubre Nuestro Menú Gourmet</h2>
+        
+        <div class="row">
+            
+            <div class="col-md-3">
+                <div class="nav flex-column nav-pills delizia-vertical-tabs shadow-sm" id="v-pills-tab" role="tablist" aria-orientation="vertical">
+                    
+                    <button class="nav-link active" id="v-pills-tarta-tab" data-bs-toggle="pill" data-bs-target="#v-pills-tarta" type="button" role="tab" aria-controls="v-pills-tarta" aria-selected="true">
+                        <i class="fas fa-birthday-cake me-2"></i> Tartas Clásicas
+                    </button>
+                    
+                    <button class="nav-link" id="v-pills-mousse-tab" data-bs-toggle="pill" data-bs-target="#v-pills-mousse" type="button" role="tab" aria-controls="v-pills-mousse" aria-selected="false">
+                        <i class="fas fa-ice-cream me-2"></i> Postres Fríos
+                    </button>
+                    
+                    <button class="nav-link" id="v-pills-alfajor-tab" data-bs-toggle="pill" data-bs-target="#v-pills-alfajor" type="button" role="tab" aria-controls="v-pills-alfajor" aria-selected="false">
+                        <i class="fas fa-cookie-bite me-2"></i> Repostería Fina
+                    </button>
+                    
+                    <button class="nav-link" id="v-pills-cafe-tab" data-bs-toggle="pill" data-bs-target="#v-pills-cafe" type="button" role="tab" aria-controls="v-pills-cafe" aria-selected="false">
+                        <i class="fas fa-mug-hot me-2"></i> Café y Bebidas
+                    </button>
+                    
+                </div>
+            </div>
+
+            <div class="col-md-9">
+                <div class="tab-content delizia-content-area shadow-lg p-4 bg-white rounded-3" id="v-pills-tabContent">
+                    
+                    <div class="tab-pane fade show active" id="v-pills-tarta" role="tabpanel" aria-labelledby="v-pills-tarta-tab">
+                        <h3 class="fw-bold text-delizia-accent mb-4">Tartas Clásicas</h3>
+                        <div class="row align-items-center product-item-delizia p-3">
+                            <div class="col-md-4">
+                                <img src="./img/tarta-chocolate.jpg" class="img-fluid rounded-3" alt="Tarta de Chocolate Intenso">
+                            </div>
+                            <div class="col-md-8">
+                                <h4 class="fw-bold">Tarta de Chocolate Intenso</h4>
+                                <p class="small text-muted">Cacao 70%, base de almendras y cobertura de ganache. *Precio: Bs 120*</p>
+                                <button class="btn btn-sm btn-delizia-primary">Ver Detalles</button>
+                            </div>
+                        </div>
+                        <div class="row align-items-center product-item-delizia p-3 mt-3">
+                            <div class="col-md-4">
+                                <img src="./img/tarta-fresa.jpg" class="img-fluid rounded-3" alt="Tarta de Fresas">
+                            </div>
+                            <div class="col-md-8">
+                                <h4 class="fw-bold">Tarta de Fresas y Crema</h4>
+                                <p class="small text-muted">Fresas frescas de temporada y crema pastelera ligera. *Precio: Bs 110*</p>
+                                <button class="btn btn-sm btn-delizia-primary">Ver Detalles</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="v-pills-mousse" role="tabpanel" aria-labelledby="v-pills-mousse-tab">
+                           <h3 class="fw-bold text-delizia-accent mb-4">Postres Fríos</h3>
+                           <div class="row align-items-center product-item-delizia p-3">
+                                <div class="col-md-4">
+                                    <img src="./img/mousse-frutos.jpg" class="img-fluid rounded-3" alt="Mousse de Frutos Rojos">
+                                </div>
+                                <div class="col-md-8">
+                                    <h4 class="fw-bold">Mousse de Frutos Rojos</h4>
+                                    <p class="small text-muted">Textura aireada con coulis natural de frambuesa y mora. *Precio: Bs 55*</p>
+                                    <button class="btn btn-sm btn-delizia-primary">Pedir</button>
+                                </div>
+                            </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="v-pills-alfajor" role="tabpanel" aria-labelledby="v-pills-alfajor-tab">
+                           <h3 class="fw-bold text-delizia-accent mb-4">Repostería Fina</h3>
+                           <div class="row align-items-center product-item-delizia p-3">
+                                <div class="col-md-4">
+                                    <img src="./img/alfajores.jpg" class="img-fluid rounded-3" alt="Alfajores Gourmet">
+                                </div>
+                                <div class="col-md-8">
+                                    <h4 class="fw-bold">Alfajores Gourmet (Caja 6un)</h4>
+                                    <p class="small text-muted">Rellenos de dulce de leche artesanal, con cobertura de chocolate. *Precio: Bs 45*</p>
+                                    <button class="btn btn-sm btn-delizia-primary">Comprar Caja</button>
+                                </div>
+                            </div>
+                    </div>
+                    
+                    <div class="tab-pane fade" id="v-pills-cafe" role="tabpanel" aria-labelledby="v-pills-cafe-tab">
+                        <h3 class="fw-bold text-delizia-accent mb-4">Café y Bebidas</h3>
+                        <div class="row align-items-center product-item-delizia p-3">
+                            <div class="col-md-4">
+                                <img src="./img/cafe-origen.jpg" class="img-fluid rounded-3" alt="Café de Origen">
+                            </div>
+                            <div class="col-md-8">
+                                <h4 class="fw-bold">Café Arábica de Origen</h4>
+                                <p class="small text-muted">Grano seleccionado de altura, preparado en prensa francesa. *Precio: Bs 25*</p>
+                                <button class="btn btn-sm btn-delizia-primary">Ver Opciones</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+                
+    <footer class="footer-delizia py-5 bg-secondary text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="img/delicia2.jpeg" alt="Delizia Logo" class="footer-logo rounded-circle me-3">
+                        <h4 class="text-primary-light m-0">Delizia Bolivia</h4>
+                    </div>
+                    <p class="text-white-50">Siempre frescos, siempre bolivianos. Comprometidos con tu nutrición y el sabor.</p>
+                    <p><i class="fas fa-map-marker-alt me-2 text-warning"></i> Av. Principal #123, Zona Industrial, La Paz</p>
+                    <p><i class="fas fa-phone me-2 text-warning"></i> (591) 2 272-1234</p>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="row">
+                        <div class="col-6">
+                            <h5 class="text-primary-light mb-3">Enlaces Rápidos</h5>
+                            <ul class="list-unstyled">
+                                <ul class="list-unstyled">
+                                    <li><a href="prueva.html#nosotros" class="footer-link">Nosotros</a></li> 
+                                    <li><a href="promocion.html#promociones" class="footer-link">Promociones</a></li>
+                                </ul>
+                            </ul>
+                        </div>
+                        <div class="col-6">
+                            <h5 class="text-primary-light mb-3">Síguenos</h5>
+                            <div class="social-icons-group">
+                                <a href="https://chat.whatsapp.com/Dtk2zSnXKoj3EwQ50F3h3y?mode=hqrt2" target="_blank" class="social-icon-link me-2"><i class="fab fa-whatsapp fa-2x"></i></a>
+                                <a href="https://www.facebook.com/share/19iDy7P1rP/" target="_blank" class="social-icon-link me-2"><i class="fab fa-facebook-f fa-2x"></i></a>S
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center pt-4 mt-4 border-top border-white-50">
+                <p class="m-0 text-white-50">© 2025 Delizia Bolivia — Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Contador de Visitas usando localStorage
+        let visitas = localStorage.getItem("visitasDelizia") || 0;
+        visitas++;
+        localStorage.setItem("visitasDelizia", visitas);
+        document.getElementById("contador").innerText = visitas;
+
+        // Función para manejar la búsqueda en el sitio (Mejorada para filtrar productos)
+        function handleSearch(event) {
+            event.preventDefault(); 
+            
+            const inputElement = document.getElementById("searchInput");
+            const query = inputElement.value.toLowerCase().trim();
+
+            if (!query) {
+                alert("Por favor, introduce un término de búsqueda (ej: 'productos', 'historia', 'leche').");
+                return false;
+            }
+            
+            let targetId = null;
+
+            // 1. Lógica de búsqueda: Redirigir a secciones específicas (Historia/Nosotros)
+            if (query.includes("historia") || query.includes("nosotros") || query.includes("mision") || query.includes("vision") || query.includes("quienes")) {
+                targetId = "nosotros";
+            }
+
+            if (targetId) {
+                const targetElement = document.getElementById(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({ behavior: 'smooth' });
+                    inputElement.value = '';
+                    return; // Termina la función aquí si se encontró una sección
+                }
+            }
+            
+            // 2. Lógica de filtrado de productos (si no se encontró una sección)
+            const allProducts = document.querySelectorAll('.producto-item');
+            let foundProducts = 0;
+            
+            if (allProducts.length > 0) {
+                // Hacer scroll al catálogo
+                document.getElementById("catalogo").scrollIntoView({ behavior: 'smooth' });
+
+                // Filtrar productos
+                allProducts.forEach(item => {
+                    // Buscar en el título, texto de la tarjeta o keywords
+                    const productNameElement = item.querySelector('h5');
+                    const productTextElement = item.querySelector('.card-text');
+                    
+                    const textContent = (productNameElement ? productNameElement.textContent : '').toLowerCase() + 
+                                        (productTextElement ? productTextElement.textContent : '').toLowerCase();
+                                        
+                    if (textContent.includes(query)) {
+                        item.style.display = 'block'; // Mostrar el contenedor (col-md-3)
+                        foundProducts++;
+                    } else {
+                        item.style.display = 'none'; // Ocultar el contenedor
+                    }
+                });
+
+                // Ocultar los controles de paginación si se está filtrando
+                document.getElementById('pagination-controls').style.display = foundProducts < allProducts.length ? 'none' : 'flex';
+
+
+                if (foundProducts === 0) {
+                    alert(`No se encontraron productos que coincidan con "${query}". Intenta con "Leche", "Yogurt" o "Batido".`);
+                } else {
+                    alert(`Se encontraron ${foundProducts} productos para "${query}".`);
+                }
+                inputElement.value = ''; 
+            } else if (!targetId) {
+                // Mensaje si no se encontró ni sección ni productos
+                alert(`No se encontraron resultados para "${query}". Intenta con "productos", "helados", "historia" o "nosotros".`);
+            }
+
+            return false;
+        }
+
+        // --- Lógica de Paginación ---
+        const productsPerPage = 4; // Define cuántos productos quieres por página
+        const allProducts = document.querySelectorAll('.producto-item'); // Selecciona todos los productos del catálogo
+        const totalProducts = allProducts.length;
+        const totalPages = Math.ceil(totalProducts / productsPerPage);
+        const paginationContainer = document.getElementById('pagination-controls');
+
+        function displayProducts(page) {
+            const startIndex = (page - 1) * productsPerPage;
+            const endIndex = startIndex + productsPerPage;
+
+            allProducts.forEach((product, index) => {
+                // Ocultamos/mostramos la columna del producto
+                if (index >= startIndex && index < endIndex) {
+                    product.style.display = 'block';
+                } else {
+                    product.style.display = 'none';
+                }
+            });
+        }
+
+        function setupPagination() {
+            if (totalPages <= 1) {
+                paginationContainer.style.display = 'none';
+                return;
+            }
+            
+            paginationContainer.innerHTML = ''; // Limpiar controles
+
+            for (let i = 1; i <= totalPages; i++) {
+                const li = document.createElement('li');
+                li.classList.add('page-item');
+                
+                const button = document.createElement('a');
+                button.classList.add('page-link');
+                button.href = '#catalogo';
+                button.textContent = i;
+                button.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    document.querySelector('.page-item.active')?.classList.remove('active');
+                    li.classList.add('active');
+                    displayProducts(i);
+                    // Asegurar que los productos estén visibles al cambiar de página
+                    document.getElementById('pagination-controls').style.display = 'flex'; 
+                });
+
+                li.appendChild(button);
+                paginationContainer.appendChild(li);
+            }
+            
+            // Inicializar en la página 1 y mostrar los productos
+            if (totalPages > 0) {
+                paginationContainer.querySelector('.page-item').classList.add('active');
+                displayProducts(1);
+            }
+        }
+
+        // Inicializar la paginación al cargar la página
+        setupPagination();
+    </script>
+</body>
+</html>
